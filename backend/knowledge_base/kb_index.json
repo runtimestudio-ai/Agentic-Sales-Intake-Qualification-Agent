@@ -1,0 +1,76 @@
+{
+  "resources": [
+    {
+      "id": "KB-001",
+      "title": "Runtime AI Studio Overview",
+      "type": "article",
+      "url": "https://runtimeaistudio.com/about",
+      "target_stages": ["Exploring"],
+      "description": "An introduction to Runtime AI Studio, led by Ramitha Chowdary. We are a small AI product and engineering studio that builds practical digital systems to solve real operational problems for businesses, content creators, and individuals.",
+      "keywords": ["about", "what is", "overview", "introduction", "who we are", "services", "offerings", "ramitha"]
+    },
+    {
+      "id": "KB-002",
+      "title": "Portfolio: AI Resume Screener",
+      "type": "case_study",
+      "url": "https://runtimeaistudio.com/portfolio/resume-screener",
+      "target_stages": ["Exploring", "Comparing"],
+      "description": "An AI-powered tool that allows businesses to upload bulk resumes and automatically generate a shortlist based on custom criteria. Built with React and OpenAI logic to save hours of manual screening.",
+      "keywords": ["portfolio", "project", "example", "resume", "screener", "hr", "hiring", "shortlist", "upload"]
+    },
+    {
+      "id": "KB-003",
+      "title": "Portfolio: Business Chatbot System",
+      "type": "case_study",
+      "url": "https://runtimeaistudio.com/portfolio/business-chatbot",
+      "target_stages": ["Exploring", "Comparing"],
+      "description": "A custom business chatbot application. Users can upload company PDFs or documentation, and the chatbot instantly learns the company info to answer customer queries accurately.",
+      "keywords": ["portfolio", "project", "example", "chatbot", "customer service", "pdf", "rag", "support", "document"]
+    },
+    {
+      "id": "KB-004",
+      "title": "Portfolio: AI Content Generator",
+      "type": "case_study",
+      "url": "https://runtimeaistudio.com/portfolio/content-generator",
+      "target_stages": ["Exploring", "Comparing"],
+      "description": "An AI tool for content creators and marketers. Input a topic, and it generates formatted, platform-specific posts for Instagram and LinkedIn using optimized AI prompts.",
+      "keywords": ["portfolio", "project", "example", "content", "generator", "instagram", "linkedin", "social media", "posts", "creator"]
+    },
+    {
+      "id": "KB-005",
+      "title": "Our Engineering Approach & Tech Stack",
+      "type": "spec_sheet",
+      "url": "https://runtimeaistudio.com/engineering",
+      "target_stages": ["Comparing"],
+      "description": "Details on how Runtime AI Studio operates. We work across modern web development, backend engineering (APIs, databases), UI/UX design, and AI-powered automation to build things that are fast, reliable, and easy to use.",
+      "keywords": ["tech stack", "technologies", "how you build", "engineering", "backend", "frontend", "architecture", "ai", "stack"]
+    },
+    {
+      "id": "KB-006",
+      "title": "How We Work With Clients",
+      "type": "guide",
+      "url": "https://runtimeaistudio.com/process",
+      "target_stages": ["Comparing", "Decision-Ready"],
+      "description": "We don't believe in off-the-shelf answers. We approach every project as a system design challenge: we study how tasks flow, where friction occurs, and then design custom tools. This resource explains our process from discovery to deployment.",
+      "keywords": ["process", "workflow", "how we work", "onboarding", "custom", "development", "planning", "design", "methodology"]
+    },
+    {
+      "id": "KB-007",
+      "title": "Pricing & Collaboration Models",
+      "type": "pdf",
+      "url": "https://runtimeaistudio.com/pricing",
+      "target_stages": ["Comparing", "Decision-Ready"],
+      "description": "Information on our pricing models. We offer fixed-price projects for well-defined tools (like internal dashboards or single-purpose AI wrappers), as well as ongoing system development retainers.",
+      "keywords": ["pricing", "cost", "how much", "budget", "retainer", "fixed price", "rates", "payment", "model"]
+    },
+    {
+      "id": "KB-008",
+      "title": "Booking a Discovery Call",
+      "type": "guide",
+      "url": "https://runtimeaistudio.com/contact",
+      "target_stages": ["Decision-Ready"],
+      "description": "When you are ready, you can book a discovery call where we will discuss your messy workflows, specific bottlenecks, and how we can build a smart AI-powered system to streamline your operations.",
+      "keywords": ["book", "call", "schedule", "meeting", "contact", "discovery", "ready", "start project", "talk"]
+    }
+  ]
+}
